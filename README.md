@@ -1,22 +1,23 @@
 # Ember & Bean Coffee Co. — UI/UX Design Project
 
-A modern, warm and welcoming coffee shop website design created using Figma.
+A modern, warm and welcoming coffee shop website concept designed using Figma.
 
-## ☕ Project Overview
+## Project Overview
 
-Ember & Bean Coffee Co. is a conceptual coffee shop website designed to provide customers with a simple, attractive and user-friendly online experience.
+Ember & Bean Coffee Co. is a conceptual coffee shop website created to provide customers with a simple, attractive and user-friendly online experience.
 
 The project focuses on creating a consistent visual identity, intuitive navigation and an enjoyable browsing experience.
 
-## 🎯 Project Goals
+## Project Goals
 
 - Create a modern and visually appealing coffee shop website.
 - Provide clear and intuitive navigation.
 - Present coffee products in an organised way.
-- Make important information easy to find.
-- Maintain a consistent design across all pages.
+- Make important business information easy to find.
+- Maintain a consistent design across all website pages.
+- Create a responsive and user-friendly design approach.
 
-## 👥 Target Audience
+## Target Audience
 
 - Young professionals
 - Students and friends
@@ -24,33 +25,33 @@ The project focuses on creating a consistent visual identity, intuitive navigati
 
 *These are assumed target audience groups for this concept project.*
 
-## 🔍 UX Research
+## UX Research
 
-The UX research phase helped establish the project direction, understand the website requirements and identify the main design goals.
+The UX research phase helped establish the project direction, identify website requirements and define the main design goals.
 
-![UX Research](UX-Research/01%20%E2%80%94%20Project%20Brief.png)
-
-![Design System](UX-Research/Design%20System.png)
-
-## 🗺️ Information Architecture
+## Information Architecture
 
 The website structure was planned to make navigation simple and organised.
 
-![Website Sitemap](UX-Wireframes/Website%20Sitemap.png)
+The website includes five main pages:
 
-## ✏️ Wireframes
+- Homepage
+- Menu
+- Our Story
+- Locations
+- Contact
 
-Wireframes were created to plan the layout, content structure and user experience before developing the final visual designs.
+## Wireframing
 
-![Website Wireframes](UX-Wireframes/Wireframes.png)
+Wireframes were created to plan the page layouts, content structure and navigation before developing the final user interface.
 
-## 🎨 Design System
+## Design System
 
-The visual identity uses warm, natural colours and elegant typography.
+The design system was created to maintain visual consistency throughout the website.
 
 ### Colour Palette
 
-| Colour | Hex Code |
+| Colour Name | Hex Code |
 |---|---|
 | Primary Background | `#F7F3ED` |
 | Espresso | `#2B211C` |
@@ -58,62 +59,58 @@ The visual identity uses warm, natural colours and elegant typography.
 | Terracotta | `#B86F52` |
 | Sage Green | `#7D8B73` |
 | Card Background | `#FFFDF9` |
+| Muted Text | `#766D67` |
+| Border | `#DDD5CC` |
 
 ### Typography
 
-- Headings: DM Serif Display
-- Body and UI: DM Sans
+- **Headings:** DM Serif Display
+- **Body Text:** DM Sans
+- **Navigation:** DM Sans
+- **Buttons:** DM Sans
 
-## 🖥️ Final UI Designs
+## Final UI Designs
 
-The final website includes five desktop pages.
+The final website design consists of five desktop pages.
 
-### 1. Homepage
+1. **Homepage** — Introduces the coffee shop, featured products and main website sections.
+2. **Menu Page** — Displays the available coffee products and their prices.
+3. **Our Story Page** — Presents the brand identity and coffee shop story.
+4. **Locations Page** — Provides location and opening-hour information.
+5. **Contact Page** — Provides contact details and a visual contact form concept.
 
-![Homepage](Final%20UI/01%20%E2%80%94%20Homepage%20Desktop%20UI.png)
+## Interactive Prototype
 
-### 2. Menu Page
+An interactive Figma prototype was created to demonstrate the website navigation and user interactions between the five pages.
 
-![Menu Page](Final%20UI/02%20%E2%80%94%20Menu%20Page%20Desktop%20UI.png)
+**Figma Prototype:** [Add your Figma prototype link here]
 
-### 3. Our Story Page
+## Tools & Technologies
 
-![Our Story Page](Final%20UI/03%20%E2%80%94%20Our%20Story%20Page%20Desktop%20UI.png)
+- Figma — UI/UX design and prototyping
+- Git — Version control
+- GitHub — Project documentation and portfolio showcase
 
-### 4. Locations Page
+## Key Learnings
 
-![Locations Page](Final%20UI/04%20%E2%80%94%20Locations%20Page%20Desktop%20UI.png)
-
-### 5. Contact Page
-
-![Contact Page](Final%20UI/05%20%E2%80%94%20Contact%20Page%20Desktop%20UI.png)
-
-## 🔗 Figma Prototype
-
-**View the interactive prototype:** [Add your Figma prototype link here]
-
-## 🛠️ Tools Used
-
-- Figma
-- Git
-- GitHub
-
-## 📚 What I Learned
-
-Through this project, I practised:
+Through this project, I gained practical experience in:
 
 - UX research and planning
 - Information architecture
 - Wireframing
 - UI design
-- Creating a consistent design system
-- Designing reusable components
-- Creating interactive prototypes in Figma
-- Organising and showcasing design work using GitHub
+- Colour selection and typography
+- Creating reusable design components
+- Designing consistent website layouts
+- Creating interactive prototypes
+- Using Git and GitHub to showcase design projects
 
-## 📌 Project Information
+## Project Information
 
-- **Project:** Ember & Bean Coffee Co.
-- **Project Type:** Conceptual UI/UX Design
-- **Design Tool:** Figma
-- **Platform:** Desktop Website
+| Category | Details |
+|---|---|
+| Project Name | Ember & Bean Coffee Co. |
+| Project Type | Conceptual UI/UX Design |
+| Design Tool | Figma |
+| Platform | Desktop Website |
+| Number of Pages | 5 |
