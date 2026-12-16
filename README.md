@@ -114,3 +114,5 @@ Through this project, I gained practical experience in:
 | Design Tool | Figma |
 | Platform | Desktop Website |
 | Number of Pages | 5 |
+
+**Figma Prototype:** [(https://www.figma.com/proto/MpzRBE37tihvJHV4MOl9qe/Ember---Bean-Coffee-Co.?node-id=110-44&t=2uOpxXqZZ0QNTs4d-1&scaling=min-zoom&content-scaling=fixed&page-id=15%3A14)]
